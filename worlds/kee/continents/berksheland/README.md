@@ -29,3 +29,4 @@ The Castori are expanding their operations in Berksheland, digging up the Bruinw
 
 - [The Tonguestone](locations/the-tonguestone.md): a large Rosetta-stone-style monolith in the icy north, where the [Den-Keepers](../../factions/den-keepers.md) make pilgrimages to preserve the ancient Ursine language.
 - [Hearthward](locations/hearthward.md): a small, Yeti-run settlement near the Tonguestone, populated mostly by Yetis and Ursine, where pilgrims stay.
+- [The Ice Cut](locations/the-ice-cut.md): a narrow channel through frozen rock on the back route between Longdam and Coldanchor, where the Bruinwood wagon was ambushed.

@@ -11,6 +11,7 @@ A [Castori](../../species/castori.md) fighter (he). Player character. Created in
 - He knows nothing about his birth family, what happened to them, or how he ended up in the driftwood that morning.
 - Travels with [Veralyn Fastfeet](veralyn-fastfeet.md) on [The Stubborn Tern](../../ships/the-stubborn-tern.md) to [Coldanchor](../../continents/berksheland/cities/coldanchor/README.md) in [Berksheland](../../continents/berksheland/README.md).
 - In [session 2026-11-24](../../sessions/session-2026-11-24-dm1.md): took a job from [Alder Highdam](../npcs/alder-highdam.md) with [Kessik Sunscale](../npcs/kessik-sunscale.md) to escort a Bruinwood shipment to the wharf, for 150 gp on arrival. Stayed at [The Sleeping Anchor](../../continents/berksheland/cities/coldanchor/locations/the-sleeping-anchor.md), and meets the party at dawn to begin traveling north.
+- In [session 2026-12-01](../../sessions/session-2026-12-01-dm1.md): had a good conversation with [Mother Ottilie Brandlebrook](../npcs/ottilie-brandlebrook.md) on the road north, and she offered him half off on future visits. In Longdam he stayed at the Cradle Yard, watching the shipment being loaded dutifully. On the back route he rolled a 15 on Insight and asked [Dorian Vale](../npcs/dorian-vale.md) why he was not telling the full truth, and the party agreed to keep Dorian's secret about the ridged pieces. When the ambush began at [the Ice Cut](../../continents/berksheland/locations/the-ice-cut.md), he yelled "there will be no quarter!" and drew his sword.
 
 ## Not recorded
 

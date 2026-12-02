@@ -23,6 +23,7 @@ The Castori lodges do not all fare alike under Gnawfast. [Highdam lodge](../../.
 - [The Gnawing Post](locations/the-gnawing-post.md): a tavern where off-shift crews drink.
 - [The Cradle Yard](locations/the-cradle-yard.md): where Bruinwood is cut, sorted, and numbered into cradles.
 - [Thawline Clinic](locations/thawline-clinic.md): a small infirmary that handles dig injuries.
+- [The Spice-and-Sundry](locations/the-spice-and-sundry.md): a spice shop on the Long Row, run by [Sabrah Qadir](../../../../characters/npcs/sabrah-qadir.md), a Desert Elf.
 
 ## Potential hooks (DM spoilers)
 

@@ -11,8 +11,11 @@ A warm-blooded lizardfolk employed by [Sunvault Supply Co.](../../factions/sunva
 ## Session notes
 
 - In [session 2026-11-24](../../sessions/session-2026-11-24-dm1.md): arrived in Coldanchor on the Tern, took [Alder Highdam](alder-highdam.md)'s escort job with [Ryu Boku](../pcs/ryu-boku.md), and stayed at [The Sleeping Anchor](../../continents/berksheland/cities/coldanchor/locations/the-sleeping-anchor.md).
+- In [session 2026-12-01](../../sessions/session-2026-12-01-dm1.md): joined the Bruinwood wagon in Longdam because he was cold, and rode it along the back route to the ambush at [the Ice Cut](../../continents/berksheland/locations/the-ice-cut.md).
 
 ## Not recorded
+
+- Whether he walked north with the party, and where he was before he joined the wagon in Longdam.
 
 - Appearance, age, and history.
 - Which continent he is from.

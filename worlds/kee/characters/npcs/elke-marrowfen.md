@@ -1,6 +1,6 @@
 # Elke Marrowfen
 
-An [Ursine](../species/ursine.md) laborer in [Longdam](../continents/berksheland/cities/longdam/README.md) who knew [Maren Voss](maren-voss.md).
+An [Ursine](../../species/ursine.md) laborer in [Longdam](../../continents/berksheland/cities/longdam/README.md) who knew [Maren Voss](maren-voss.md).
 
 ## Proposed, not confirmed
 

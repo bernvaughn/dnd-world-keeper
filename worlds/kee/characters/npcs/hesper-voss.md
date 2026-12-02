@@ -4,7 +4,7 @@ An [Ursine](../../species/ursine.md) woman, a dockhand and regular at [The Thawe
 
 ## The leak
 
-She is the one who leaked the shipment's route to the [Den-Keepers](../factions/den-keepers.md), by telling [Grask Ironmaw](grask-ironmaw.md), her late sister [Maren Voss](maren-voss.md)'s husband. She regrets letting it slip, because she knows he is likely to try something. This does not come out unless the players interrogate Hesper; she does not volunteer it or warn anyone.
+She is the one who leaked the shipment's route to the [Den-Keepers](../../factions/den-keepers.md), by telling [Grask Ironmaw](grask-ironmaw.md), her late sister [Maren Voss](maren-voss.md)'s husband. She regrets letting it slip, because she knows he is likely to try something. This does not come out unless the players interrogate Hesper; she does not volunteer it or warn anyone.
 
 ## Her family's name in the Den-oak
 

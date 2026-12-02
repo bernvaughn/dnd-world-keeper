@@ -1,6 +1,6 @@
 # Rooke Deepwell
 
-A [Castori](../species/castori.md) barkeep at [The Gnawing Post](../continents/berksheland/cities/longdam/locations/the-gnawing-post.md) in Longdam.
+A [Castori](../../species/castori.md) barkeep at [The Gnawing Post](../../continents/berksheland/cities/longdam/locations/the-gnawing-post.md) in Longdam.
 
 ## Proposed, not confirmed
 

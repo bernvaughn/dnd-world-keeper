@@ -1,6 +1,6 @@
 # Nora Bellweather
 
-A human nurse at [Thawline Clinic](../continents/berksheland/cities/longdam/locations/thawline-clinic.md) in Longdam. In one of the potential hooks she quietly says the roof supports were the real problem in the collapse that killed [Maren Voss](maren-voss.md), not Maren.
+A human nurse at [Thawline Clinic](../../continents/berksheland/cities/longdam/locations/thawline-clinic.md) in Longdam. In one of the potential hooks she quietly says the roof supports were the real problem in the collapse that killed [Maren Voss](maren-voss.md), not Maren.
 
 ## Proposed, not confirmed
 
