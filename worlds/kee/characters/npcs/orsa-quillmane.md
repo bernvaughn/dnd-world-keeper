@@ -4,6 +4,14 @@ Leader of the [Den-Keepers](../../factions/den-keepers.md), an [Ursine](../../sp
 
 She can read the ancient Ursine language of the name ridges in Den-oak, as can most of the Den-Keepers.
 
+## Session notes
+
+- In [session 2026-12-08](../../sessions/session-2026-12-08-dm1.md): stopped the wagon at [the Ice Cut](../../continents/berksheland/locations/the-ice-cut.md) and said: "I know what you carry. Cradle twelve. Cradle nineteen. Those names were not cut for you. Leave them, and everyone walks home." [Kessik Sunscale](kessik-sunscale.md) shot first. She killed [Reed Stillwater](reed-stillwater.md) and [Dorian Vale](dorian-vale.md) with Thunderwave, and was killed by one of [Veralyn Fastfeet](../pcs/veralyn-fastfeet.md)'s arrows. [Kessa Greywhisker](kessa-greywhisker.md) recognized her body. She had taught [Barnaby Sparkclaw](barnaby-sparkclaw.md)'s cousin the old letters.
+
+## Reading stone
+
+Still on her body: a palm-sized chip of Den-oak that warms when held near a name ridge. A Common magic item. No value recorded.
+
 ## Proposed, not confirmed
 
 - A calm elder who sees herself as a caretaker, not a fighter.

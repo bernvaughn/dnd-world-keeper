@@ -6,6 +6,10 @@ Grask lost his wife, [Maren Voss](maren-voss.md), who was the sister of [Hesper 
 
 A piece of name-ridged Den-oak in the shipment bears Maren's name, and probably several "Voss" ones, which makes the ambush personal for him.
 
+## Session notes
+
+- In [session 2026-12-08](../../sessions/session-2026-12-08-dm1.md): when [Orsa Quillmane](orsa-quillmane.md) was attacked he flew into a frenzy and killed [Hazel Talltimber](hazel-talltimber.md). Her death fed his rage, and he fought until [Ryu Boku](../pcs/ryu-boku.md) cut him down. [Kessa Greywhisker](kessa-greywhisker.md) recognized his body. He carried Gnawfast's settlement letter about [Maren Voss](maren-voss.md).
+
 ## Proposed, not confirmed
 
 - A huge, silent brawler.

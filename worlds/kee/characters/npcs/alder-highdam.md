@@ -6,6 +6,7 @@ A [Castori](../../species/castori.md) dockmaster at [Bruinwood Wharf](../../cont
 
 - In [session 2026-11-24](../../sessions/session-2026-11-24-dm1.md): hired [Ryu Boku](../pcs/ryu-boku.md) and [Kessik Sunscale](kessik-sunscale.md) to escort the Bruinwood shipment, agreeing to pay 150 gp on its arrival at the wharf, and put them up at [The Sleeping Anchor](../../continents/berksheland/cities/coldanchor/locations/the-sleeping-anchor.md) for the night. He has a tab there, which he approved for Ryu and Kessik. [Veralyn Fastfeet](../pcs/veralyn-fastfeet.md) claimed to be on it and got a free extra room; he is not expected to look closely enough to notice the extra charge.
 - In [session 2026-12-01](../../sessions/session-2026-12-01-dm1.md): the party learned from [Dorian Vale](dorian-vale.md) that the name-ridged pieces are in the shipment, and agreed to keep it quiet. Alder still does not know. Dorian said Alder asked for the back route.
+- In [session 2026-12-08](../../sessions/session-2026-12-08-dm1.md): received the shipment, paid [Ryu Boku](../pcs/ryu-boku.md) the 150 gp, and called for the coroner. The deaths are being treated as a bandit attack. He took [Dorian Vale](dorian-vale.md)'s ledger (not yet read) and the 40 gp for next of kin, and gave the settlement letter to [Hesper Voss](hesper-voss.md) unread. He still does not know about the ridged pieces. Nobody explicitly kept it from him; it did not come up.
 
 ## Not recorded
 

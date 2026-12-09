@@ -9,6 +9,7 @@ Reed's lodge elder, [Cedar Stillwater](cedar-stillwater.md), set him up as the d
 ## Session notes
 
 - In [session 2026-12-01](../../sessions/session-2026-12-01-dm1.md): drove the shipment's wagon out of Longdam and along the back route. He was driving when the ambush began at [the Ice Cut](../../continents/berksheland/locations/the-ice-cut.md).
+- In [session 2026-12-08](../../sessions/session-2026-12-08-dm1.md): killed at [the Ice Cut](../../continents/berksheland/locations/the-ice-cut.md) by [Orsa Quillmane](orsa-quillmane.md)'s Thunderwave. His body was taken to [The Quiet House](../../continents/berksheland/cities/coldanchor/locations/the-quiet-house.md).
 
 ## Proposed, not confirmed
 

@@ -36,6 +36,7 @@ The Castori and Ursine generally get along here, but some tension exists because
 - [Honeycask Exchange](locations/honeycask-exchange.md): a trading hall for honey products.
 - [The Rimed Compass](locations/the-rimed-compass.md): a shop for maps, charts, and cold-weather gear.
 - [Kettlefrost College](locations/kettlefrost-college.md): a small, fancy college teaching culinary arts and arcane study together.
+- [The Quiet House](locations/the-quiet-house.md): the coroner's office and morgue.
 
 ## Not recorded
 

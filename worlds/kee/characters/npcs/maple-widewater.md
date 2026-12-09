@@ -5,6 +5,7 @@ An older [Castori](../../species/castori.md) prospector, around 50, from the Wid
 ## Session notes
 
 - In [session 2026-12-01](../../sessions/session-2026-12-01-dm1.md): met the party on day 3 of the back route. He was just passing through. [Cornelius Tundrafluff](../pcs/cornelius-tundrafluff.md) traded him snow cones for dried fish, and he warned the party about [the Ice Cut](../../continents/berksheland/locations/the-ice-cut.md). He did not mention Ursine camps or the ridges.
+- In [session 2026-12-08](../../sessions/session-2026-12-08-dm1.md): caught up with the party on day 6, after the fight. They talked politely for a while, and took his advice to wait until dark before bringing the bodies into Coldanchor. They did not buy his tarp.
 
 ## Not recorded
 

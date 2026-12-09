@@ -13,6 +13,10 @@ A faction of particularly zealous [Ursine](../species/ursine.md) in [Berksheland
 
 Only a few Ursine can read the ancient language of the name ridges in [Den-oak](../items/bruinwood.md), but most of the Den-Keepers can, led by Orsa. Those who can't strive to learn. The language is passed down by elders. The Den-Keepers also make pilgrimages to [The Tonguestone](../continents/berksheland/locations/the-tonguestone.md), a large Rosetta-stone-style monolith in the icy north, somewhere safe from most people because it is cold and treacherous, to observe the stone and preserve the language.
 
+## In play
+
+- In [session 2026-12-08](../sessions/session-2026-12-08-dm1.md): their leader [Orsa Quillmane](../characters/npcs/orsa-quillmane.md), [Grask Ironmaw](../characters/npcs/grask-ironmaw.md), [Anselm Thickpaw](../characters/npcs/anselm-thickpaw.md), [Brenna Rimeback](../characters/npcs/brenna-rimeback.md), and [Odo Cragfur](../characters/npcs/odo-cragfur.md) were killed at the Ice Cut. Who leads now is not recorded.
+
 ## Proposed, not confirmed
 
 - They are not against all Castori; they want the digging stopped.

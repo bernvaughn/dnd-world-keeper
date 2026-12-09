@@ -10,6 +10,10 @@ She is the one who leaked the shipment's route to the [Den-Keepers](../../factio
 
 One piece of name-ridged Den-oak in the shipment bears her sister [Maren Voss](maren-voss.md)'s name, and there are probably several "Voss" ones. It gives her a reason to break if the players interrogate her.
 
+## Session notes
+
+- In [session 2026-12-08](../../sessions/session-2026-12-08-dm1.md): [Alder Highdam](alder-highdam.md) gave her, as next of kin, the Gnawfast settlement letter [Grask](grask-ironmaw.md) carried. Out of respect, he did not read it. The letter blames [Maren](maren-voss.md) for the collapse.
+
 ## Not recorded
 
 - Which wharf she works on, and who she talks to openly.

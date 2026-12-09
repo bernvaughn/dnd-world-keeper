@@ -12,6 +12,7 @@ A warm-blooded lizardfolk employed by [Sunvault Supply Co.](../../factions/sunva
 
 - In [session 2026-11-24](../../sessions/session-2026-11-24-dm1.md): arrived in Coldanchor on the Tern, took [Alder Highdam](alder-highdam.md)'s escort job with [Ryu Boku](../pcs/ryu-boku.md), and stayed at [The Sleeping Anchor](../../continents/berksheland/cities/coldanchor/locations/the-sleeping-anchor.md).
 - In [session 2026-12-01](../../sessions/session-2026-12-01-dm1.md): joined the Bruinwood wagon in Longdam because he was cold, and rode it along the back route to the ambush at [the Ice Cut](../../continents/berksheland/locations/the-ice-cut.md).
+- In [session 2026-12-08](../../sessions/session-2026-12-08-dm1.md): took the first shot at [Orsa Quillmane](orsa-quillmane.md) at [Ryu Boku](../pcs/ryu-boku.md)'s direction. He survived her Thunderwave, and Ryu stabilized him before he bled out. He is very thankful, and is with Ryu and happy to assist him for the time being.
 
 ## Not recorded
 

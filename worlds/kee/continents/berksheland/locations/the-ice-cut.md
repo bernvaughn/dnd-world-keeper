@@ -5,10 +5,11 @@ A narrow channel through frozen rock on the back route between [Longdam](../citi
 ## In play
 
 - In [session 2026-12-01](../../../sessions/session-2026-12-01-dm1.md): the Bruinwood wagon reached the Ice Cut and the ambush began. [Veralyn Fastfeet](../../../characters/pcs/veralyn-fastfeet.md) hid under the wagon, [Ryu Boku](../../../characters/pcs/ryu-boku.md) yelled "there will be no quarter!" and drew his sword, and [Cornelius Tundrafluff](../../../characters/pcs/cornelius-tundrafluff.md) was ready to sell snow cones. The session ended there.
+- In [session 2026-12-08](../../../sessions/session-2026-12-08-dm1.md): the fight was played out. [Orsa Quillmane](../../../characters/npcs/orsa-quillmane.md), [Grask Ironmaw](../../../characters/npcs/grask-ironmaw.md), and three other Ursine died, as did Hazel, Reed, and Dorian.
 
-## The ambush (DM spoilers, prepared, not played)
+## The ambush (DM spoilers, as prepared)
 
-This is the DM's prepared scene for the [Bruinwood Wharf](../cities/coldanchor/locations/bruinwood-wharf.md) hook. The only part played so far is the party's reaction above.
+This is the DM's prepared scene for the [Bruinwood Wharf](../cities/coldanchor/locations/bruinwood-wharf.md) hook. For what happened in play, see above and the session logs.
 
 - The wagon enters a slot of frozen rock with walls rising on both sides, and a boulder rolls onto the road ahead.
 - [Orsa Quillmane](../../../characters/npcs/orsa-quillmane.md) steps out ahead of the wagon, calm, with a carved staff. She wants the name-ridged pieces, can name the cradles, and offers to let everyone else go.
