@@ -14,6 +14,10 @@ A [Castori](../../species/castori.md) fighter (he). Player character. Created in
 - In [session 2026-12-01](../../sessions/session-2026-12-01-dm1.md): had a good conversation with [Mother Ottilie Brandlebrook](../npcs/ottilie-brandlebrook.md) on the road north, and she offered him half off on future visits. In Longdam he stayed at the Cradle Yard, watching the shipment being loaded dutifully. On the back route he rolled a 15 on Insight and asked [Dorian Vale](../npcs/dorian-vale.md) why he was not telling the full truth, and the party agreed to keep Dorian's secret about the ridged pieces. When the ambush began at [the Ice Cut](../../continents/berksheland/locations/the-ice-cut.md), he yelled "there will be no quarter!" and drew his sword.
 - In [session 2026-12-08](../../sessions/session-2026-12-08-dm1.md): at [the Ice Cut](../../continents/berksheland/locations/the-ice-cut.md) he directed [Kessik Sunscale](../npcs/kessik-sunscale.md) to take the first shot at [Orsa Quillmane](../npcs/orsa-quillmane.md), and later cut down [Grask Ironmaw](../npcs/grask-ironmaw.md). He stabilized Kessik before he bled out, loaded the crew's bodies onto the wagon, and tied the Ursine bodies behind it. At the wharf he received the 150 gp, which he has kept and not yet split. He offered condolences, persuaded [Willow Smoothstone](../npcs/willow-smoothstone.md) to take the bodies in that night, and helped move them. Kessik is now with him. 300 XP.
 
+## Session notes
+
+- In [session 2026-12-22](../../sessions/session-2026-12-22-dm1.md): talked the accountant into settling the tab with Alder (22). Gave Kessik 25 gp. Received 20 gp from Tansy and gave Veralyn 10. Bought a map (1 gp). 300 XP (1,500 total, having started at level 3).
+
 ## Not recorded
 
 - Where the Floodedfield den is, whether Floodedfield is the den name he lost, and which spelling is right.

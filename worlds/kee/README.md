@@ -42,3 +42,4 @@ From Discord messages. Posted 5/4/2025. The prompts players answered when making
 - [`continents/sead/`](continents/sead/README.md) the continent of Sead
 - [`continents/xianhua/`](continents/xianhua/README.md) the continent of Xianhua
 - [`continents/berksheland/`](continents/berksheland/README.md) the continent of Berksheland
+- [`continents/tidegold/`](continents/tidegold/README.md) Tidegold, in the Sunspill Chain

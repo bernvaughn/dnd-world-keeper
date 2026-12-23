@@ -16,6 +16,7 @@ Only a few Ursine can read the ancient language of the name ridges in [Den-oak](
 ## In play
 
 - In [session 2026-12-08](../sessions/session-2026-12-08-dm1.md): their leader [Orsa Quillmane](../characters/npcs/orsa-quillmane.md), [Grask Ironmaw](../characters/npcs/grask-ironmaw.md), [Anselm Thickpaw](../characters/npcs/anselm-thickpaw.md), [Brenna Rimeback](../characters/npcs/brenna-rimeback.md), and [Odo Cragfur](../characters/npcs/odo-cragfur.md) were killed at the Ice Cut. Who leads now is not recorded.
+- In [session 2026-12-22](../sessions/session-2026-12-22-dm1.md): a cache with practice chips was found at the Ice Cut. [Hedda Frostmantle](../characters/npcs/hedda-frostmantle.md) and [Rusk](../characters/npcs/rusk.md) stopped the party on the back route.
 
 ## Proposed, not confirmed
 

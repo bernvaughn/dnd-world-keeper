@@ -24,6 +24,10 @@ An inn in [Coldanchor](../README.md). [Alder Highdam](../../../../../characters/
 
 - [Dagny Thornfeld](../../../../../characters/npcs/dagny-thornfeld.md): the Ursine owner, approved by the owner.
 
+## In play
+
+- In [session 2026-12-22](../../../../../sessions/session-2026-12-22-dm1.md): the party collected their things, and Ryu got an accountant to take the tab up with Alder. Kessik stayed on.
+
 ## Not recorded
 
 - Prices, room count, and layout.

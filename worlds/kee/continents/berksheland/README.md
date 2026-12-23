@@ -9,6 +9,17 @@ A lumpy circle with a split down the middle.
 - **The north** is an icy wasteland.
 - **The south** is still cold, but mostly comfortable for races that don't mind harsh winters and chilly days.
 
+The north and south are divided by glaciers running across the middle.
+
+![Player map of Berksheland](map.png)
+
+## Roads
+
+- The main road links [Longdam](cities/longdam/README.md) and [Coldanchor](cities/coldanchor/README.md) (5 days).
+- The back route also links them (6 days), through [the Ice Cut](locations/the-ice-cut.md).
+- A road from [Farkight](cities/farkight/README.md) joins the back route.
+- A road from [Honeyhearth](cities/honeyhearth/README.md) joins the main road.
+
 ## Cities
 
 - [Longdam](cities/longdam/README.md): the [Gnawfast Excavation Co.](../../factions/gnawfast-excavation-co.md) company town, a long east-west town in the middle of the continent, with homes on the comfortable side and easy access to the icy north.

@@ -18,3 +18,4 @@ The coroner's office and morgue of [Coldanchor](../README.md), near the docks. A
 ## In play
 
 - In [session 2026-12-08](../../../../../sessions/session-2026-12-08-dm1.md): the dead from the Ice Cut were brought here at night, with [Ryu Boku](../../../../../characters/pcs/ryu-boku.md) and [Veralyn Fastfeet](../../../../../characters/pcs/veralyn-fastfeet.md) helping. Identification and paperwork are under way.
+- In [session 2026-12-22](../../../../../sessions/session-2026-12-22-dm1.md): Barnaby and Tansy waited for the party here. Orsa's reading stone was found to be missing.

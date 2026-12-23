@@ -9,6 +9,7 @@ A piece of name-ridged Den-oak in the shipment bears Maren's name, and probably 
 ## Session notes
 
 - In [session 2026-12-08](../../sessions/session-2026-12-08-dm1.md): when [Orsa Quillmane](orsa-quillmane.md) was attacked he flew into a frenzy and killed [Hazel Talltimber](hazel-talltimber.md). Her death fed his rage, and he fought until [Ryu Boku](../pcs/ryu-boku.md) cut him down. [Kessa Greywhisker](kessa-greywhisker.md) recognized his body. He carried Gnawfast's settlement letter about [Maren Voss](maren-voss.md).
+- In [session 2026-12-22](../../sessions/session-2026-12-22-dm1.md): Ryu told Tansy that Grask was at the Ice Cut, without saying who killed him.
 
 ## Proposed, not confirmed
 

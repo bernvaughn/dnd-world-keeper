@@ -15,6 +15,10 @@ A [Yeti](../../species/yeti.md) artificer (he/him). Player character. Created in
 - In [session 2026-12-01](../../sessions/session-2026-12-01-dm1.md): in Longdam he rolled a 21 on History talking to [Tamarack Highdam](../npcs/tamarack-highdam.md) about the ridged wood, and learned the ridges are Ursine names in the ancient language, that the [Den-Keepers](../../factions/den-keepers.md) oppose the digging, and that they would want these pieces. He rolled a 22 shopping at [The Spice-and-Sundry](../../continents/berksheland/cities/longdam/locations/the-spice-and-sundry.md), where [Sabrah Qadir](../npcs/sabrah-qadir.md) gave him about a third off. He spent 31 gp on snow cone ingredients and got a small jar of sun-dried cherries. He set his snow cone price at 5 cp. He traded snow cones to [Maple Widewater](../npcs/maple-widewater.md) for dried fish, and was ready to sell snow cones when the ambush began at [the Ice Cut](../../continents/berksheland/locations/the-ice-cut.md).
 - In [session 2026-12-08](../../sessions/session-2026-12-08-dm1.md): went down midway through the fight at [the Ice Cut](../../continents/berksheland/locations/the-ice-cut.md), and [Anselm Thickpaw](../npcs/anselm-thickpaw.md) started dragging him away. He was knocked out for part of the fight and mostly running for his life. He believes the attackers were bandits. Back in Coldanchor he went straight home to his mother instead of the wharf. In the morning he told [Barnaby Sparkclaw](../npcs/barnaby-sparkclaw.md) what he knew, including being kidnapped. 300 XP.
 
+## Session notes
+
+- In [session 2026-12-22](../../sessions/session-2026-12-22-dm1.md): agreed to take Tansy, his childhood friend, north. Got a red sweater and two beaver-sized ones from his mother. Found the tracks at the Ice Cut, and drove off wolves with fish syrup and snow cones, keeping 2 pieces of jerky. He is saving for a 500 gp cart upgrade. 300 XP (1,500 total, having started at level 3).
+
 ## Not recorded
 
 - Background and history.
