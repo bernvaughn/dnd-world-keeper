@@ -5,7 +5,7 @@ This repo tracks the owner's Dungeons & Dragons worlds. Read this file before ma
 ## The worlds
 
 - `worlds/vpl/` is the Vassalboro Public Library game. Its continent is Faerun. The setting started from Forgotten Realms but has grown into its own thing, so published canon is only a starting point. Treat what is written in this repo as the truth, and record places where it diverges from canon.
-- `worlds/kee/` is Keenan's Tuesday game. Its continents are Sead and Xianhua.
+- `worlds/kee/` is Keenan's Tuesday game. Its continents are Sead, Xianhua, and Berksheland. Berksheland is a sub-game of the main Sead game: a winter adventure on a different continent in the same world. It shares the world's lore, so keep it in `worlds/kee/` rather than treating it as a separate world. Keep track of which game a session belongs to.
 
 Each world is a distinct game played with different people. Never mix characters, places, factions, items, or events between worlds. If a request is ambiguous about which world it concerns, ask.
 

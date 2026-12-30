@@ -1,6 +1,6 @@
 # KEE: Keenan's Tuesday Game
 
-Keenan's Tuesday game, set across the continents of Sead, Xianhua, and Berksheland. Sessions are played on Tuesdays.
+Keenan's Tuesday game, set across the continents of Sead, Xianhua, and Berksheland. Sessions are played on Tuesdays. Berksheland is a winter sub-game of the Sead game, on its own continent.
 
 ## Setting
 

@@ -7,7 +7,7 @@ A tracker for my Dungeons & Dragons worlds. Each world is a separate game played
 | Slug | Game | Setting |
 |------|------|---------|
 | [`vpl`](worlds/vpl/README.md) | Vassalboro Public Library game | Faerun (homebrewed from Forgotten Realms) |
-| [`kee`](worlds/kee/README.md) | Keenan's Tuesday game | Sead and Xianhua |
+| [`kee`](worlds/kee/README.md) | Keenan's Tuesday game | Sead and Xianhua, plus the Berksheland sub-game |
 
 ## Structure
 
