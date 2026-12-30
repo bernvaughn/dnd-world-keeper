@@ -18,6 +18,7 @@ A [Yeti](../../species/yeti.md) artificer (he/him). Player character. Created in
 ## Session notes
 
 - In [session 2026-12-22](../../sessions/session-2026-12-22-dm1.md): agreed to take Tansy, his childhood friend, north. Got a red sweater and two beaver-sized ones from his mother. Found the tracks at the Ice Cut, and drove off wolves with fish syrup and snow cones, keeping 2 pieces of jerky. He is saving for a 500 gp cart upgrade. 300 XP (1,500 total, having started at level 3).
+- In [session 2026-12-29](../../sessions/session-2026-12-29-dm1.md): made 2 gp, 2 sp, 5 cp selling snow cones. Spent 6 gp, 3 sp on smoked date syrup, fire pepper honey, Honeyhearth clover honey, 2 frost lime peels, 2 blue salt plums, and 2 spruce tip cordials. Traced the reading stone to Mirella and Corbin Ashby, and lured Ashby out of The Gnawing Post to Rusk. 175 XP (1,675 total).
 
 ## Not recorded
 

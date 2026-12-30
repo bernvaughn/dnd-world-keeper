@@ -13,6 +13,7 @@ A halfling rogue (she). Player character. Created in session 0 (2026-11-24).
 ## Session notes
 
 - In [session 2026-12-22](../../sessions/session-2026-12-22-dm1.md): stole 7 gp, 4 sp, and a pair of spectacles from an accountant at The Sleeping Anchor. Got 10 gp from Ryu out of Tansy's payment. Found the Den-Keeper cache and practice chips at the Ice Cut. 300 XP (1,500 total, having started at level 3).
+- In [session 2026-12-29](../../sessions/session-2026-12-29-dm1.md): stole the Boots of False Tracks and Orsa's reading stone from The Patient Kettle, and a Gnawfast key from The Unclaimed Shelf. Showed Ryu the key and stone, and Tansy recognized the stone. 175 XP (1,675 total).
 
 ## Not recorded
 

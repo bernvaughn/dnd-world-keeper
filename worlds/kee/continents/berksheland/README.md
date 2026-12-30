@@ -36,6 +36,10 @@ An ancient petrified wood runs deep under Berksheland's ice. It is especially us
 
 The Castori are expanding their operations in Berksheland, digging up the Bruinwood, and the Ursine are in tension with them over it. The bulk of the Castori operations run under Gnawfast Excavation Co., out of Longdam.
 
+## History of the conflict
+
+As [Hedda Frostmantle](../../characters/npcs/hedda-frostmantle.md) told it in [session 2026-12-29](../../sessions/session-2026-12-29-dm1.md): the Castori have been in the ice for thirty winters, and at first cut stone and timber and traded with the Ursine. Eight winters ago a warm summer drew the glacier back near [Longdam](cities/longdam/README.md), uncovering more Bruinwood than anyone knew of. The Castori saws went into it, someone saw half a name in the sawdust, and the company would not stop.
+
 ## Locations
 
 - [The Tonguestone](locations/the-tonguestone.md): a large Rosetta-stone-style monolith in the icy north, where the [Den-Keepers](../../factions/den-keepers.md) make pilgrimages to preserve the ancient Ursine language.

@@ -5,6 +5,7 @@ A middle-aged [Desert Elf](../../species/desert-elf.md) who runs [The Spice-and-
 ## Session notes
 
 - In [session 2026-12-01](../../sessions/session-2026-12-01-dm1.md): sold [Cornelius Tundrafluff](../pcs/cornelius-tundrafluff.md) snow cone ingredients, with about a third off a bulk order, and added a small jar of sun-dried cherries. They talked recipes and left on good terms, with no formal supplier contract. [Veralyn Fastfeet](../pcs/veralyn-fastfeet.md) was there and stole nothing.
+- In [session 2026-12-29](../../sessions/session-2026-12-29-dm1.md): sold Cornelius new flavors and Honeyhearth clover honey, and asked him to bring her a snow cone next time.
 
 ## Not recorded
 

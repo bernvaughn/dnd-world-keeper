@@ -22,12 +22,19 @@ A narrow, warm-lit spice shop on the Long Row in [Longdam](../README.md), tucked
 | Saffron threads | 60 gp a jar |
 | Jade-handled spice grinder | 75 gp |
 | Rare dried sun-cherries | 100 gp a pouch |
+| Smoked date syrup | 1 gp |
+| Fire pepper honey | 1 gp |
+| Frost lime, candied peel | 8 sp |
+| Blue salt plum | 6 sp |
+| Spruce tip cordial | 5 sp |
+| Honeyhearth clover honey | 5 sp |
 
 The saffron and sun-cherries are kept in a locked case behind the counter.
 
 ## Session notes
 
 - In [session 2026-12-01](../../../../../sessions/session-2026-12-01-dm1.md): [Cornelius Tundrafluff](../../../../../characters/pcs/cornelius-tundrafluff.md) and [Veralyn Fastfeet](../../../../../characters/pcs/veralyn-fastfeet.md) shopped here for snow cone ingredients. Cornelius spent 31 gp, with about a third off, and got a small jar of sun-dried cherries. Veralyn stole nothing.
+- In [session 2026-12-29](../../../../../sessions/session-2026-12-29-dm1.md): Cornelius bought new flavors and promised to visit again.
 
 ## Not recorded
 

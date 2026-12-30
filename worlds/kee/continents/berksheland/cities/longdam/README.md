@@ -24,6 +24,10 @@ The Castori lodges do not all fare alike under Gnawfast. [Highdam lodge](../../.
 - [The Cradle Yard](locations/the-cradle-yard.md): where Bruinwood is cut, sorted, and numbered into cradles.
 - [Thawline Clinic](locations/thawline-clinic.md): a small infirmary that handles dig injuries.
 - [The Spice-and-Sundry](locations/the-spice-and-sundry.md): a spice shop on the Long Row, run by [Sabrah Qadir](../../../../characters/npcs/sabrah-qadir.md), a Desert Elf.
+- [The Patient Kettle](locations/the-patient-kettle.md): a magic item shop.
+- [The Unclaimed Shelf](locations/the-unclaimed-shelf.md): a lost-and-found pawnshop.
+- [Tamped & Tied](locations/tamped-and-tied.md): a general store.
+- [The Dry Paw](locations/the-dry-paw.md): an inn.
 
 ## Potential hooks (DM spoilers)
 

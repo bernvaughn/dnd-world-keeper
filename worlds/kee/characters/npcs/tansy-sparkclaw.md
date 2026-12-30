@@ -5,6 +5,7 @@ An [Ursine](../../species/ursine.md) (she/her), [Barnaby Sparkclaw](barnaby-spar
 ## Session notes
 
 - In [session 2026-12-22](../../sessions/session-2026-12-22-dm1.md): hired the party to take Orsa's body home to [Frostden](../../continents/berksheland/cities/frostden/README.md), paying 20 gp with 12 gp due on arrival. She showed them how the practice chips work.
+- In [session 2026-12-29](../../sessions/session-2026-12-29-dm1.md): bought a Longdam Lid. Recognized Orsa's reading stone, and went with Cornelius to trace it. Anselm Thickpaw had shown her how to hold the practice chips.
 
 ## Proposed (not confirmed)
 

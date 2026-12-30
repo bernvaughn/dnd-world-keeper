@@ -17,6 +17,7 @@ A [Castori](../../species/castori.md) fighter (he). Player character. Created in
 ## Session notes
 
 - In [session 2026-12-22](../../sessions/session-2026-12-22-dm1.md): talked the accountant into settling the tab with Alder (22). Gave Kessik 25 gp. Received 20 gp from Tansy and gave Veralyn 10. Bought a map (1 gp). 300 XP (1,500 total, having started at level 3).
+- In [session 2026-12-29](../../sessions/session-2026-12-29-dm1.md): told Hedda they were taking Orsa home to Frostden, and admitted to being at the fight. Paid 12 gp for goggles, mittens, twine, a Longdam Lid, a tail mitten, a pound of nuts, and a coat, ice boots, hat, and mittens for Veralyn, then 3 gp, 5 sp for a family room. Learned about Ashby's errand from two diggers. 175 XP (1,675 total).
 
 ## Not recorded
 
